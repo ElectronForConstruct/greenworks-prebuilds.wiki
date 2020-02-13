@@ -33,4 +33,4 @@ Search > Replace... > Find what: "electronforconstruct" > Replace with: #Your Ac
 2. **Travis CLI** will now **build** your prebuilds
 3. **Cancel build process** by pressing the "X" in the "build history" tab
 4. **Navigate** to: More Options... > Settings... > Cron Jobs
-5. **Select** your _branch_, _interval_ and _always run_ (this will automatically build files)
+5. **Select** your _branch_, _interval_ and _always run_ (this will automatically build the prebuild files)
