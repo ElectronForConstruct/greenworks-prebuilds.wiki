@@ -30,7 +30,7 @@ Search > Replace... > Find what: "electronforconstruct" > Replace with: #Your Ac
 
 ## 3. Pushing Travis CLI Builds
 1. **Go to GitHub desktop** and _commit + push_ the file changes
-2. **Travis CLI** will now **build** your prebuilds (check under "build history" tab for your repository)
-3. **Cancel build process** by pressing the "X" in the build "history history" tab
+2. **Travis CLI** will now **build** your prebuilds
+3. **Cancel build process** by pressing the "X" in the "build history" tab
 4. **Navigate** to: More Options... > Settings... > Cron Jobs
 5. **Select** your _branch_, _interval_ and _always run_ (this will automatically build files)
