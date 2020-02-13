@@ -9,7 +9,7 @@
 3. **Clone** your Prebuilds Fork locally using **GitHub Desktop**
 4. **Switch** to the `master` **branch** if required
 6. **Open** the _.travis.yml_ file using **Notepad++**
-7. **Edit** _line 63_ and **replace the URL** with your custom **Greenworks Fork** URL <br> (Example: `  - git clone https://github.com/TheRealDannyyy/Steam4C2-Custom-Prebuilds greenworks`)
+7. **Edit** _line 63_ and **replace the URL** with your custom **Greenworks Fork** URL <br> (Example: `  - git clone https://github.com/TheRealDannyyy/Greenworks-Experimental greenworks`)
 8. **Open** the following files in **Notepad++**: 
 - _Readme.md_ [\greenworks-prebuilds]
 - _Package.json_ [\greenworks-prebuilds]
