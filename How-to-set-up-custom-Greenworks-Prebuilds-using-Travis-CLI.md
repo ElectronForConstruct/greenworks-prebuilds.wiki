@@ -20,7 +20,7 @@ Search > Replace... > Find what: "electronforconstruct" > Replace with: #Your Ac
 11. **_OPTIONAL:_** Update Steamworks files inside the SDK.zip, if required by your custom Greenworks Fork
 
 ## 2. Preparing Travis CI
-1. **Activate GitHub Apps Integration** for [Travis CLI](https://travis-ci.com/account/repositories)
+1. **Activate GitHub Apps Integration** for [Travis CI](https://travis-ci.com/account/repositories)
 2. **Select** your GitHub **Greenworks Prebuilds Fork** Repository
 3. **Navigate** to: More Options... > Settings... > Environment Variables
 4. **Generate a new token** on [GitHub](https://github.com/settings/tokens/new) with the **name** `GH_TOKEN`
