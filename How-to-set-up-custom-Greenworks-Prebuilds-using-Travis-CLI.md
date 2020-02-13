@@ -24,7 +24,7 @@ Search > Replace... > Find what: "electronforconstruct" > Replace with: #Your Ac
 2. **Select** your GitHub **Greenworks Prebuilds Fork** Repository
 3. **Navigate** to: More Options... > Settings... > Environment Variables
 4. **Generate a new token** on [GitHub](https://github.com/settings/tokens/new) with the **name** `GH_TOKEN`
-5. **Copy** the given **token value** (optional: back it up it inside a local text file)
+5. **Copy** the given **token value**
 6. **Add** new _Environment Variable_ on **Travis CLI** with the **name** `GH_TOKEN` and the given **token as the value**
 7. **Add** another _Environment Variable_ with the **name** `ZIP_PASSWORD` and the [requested](https://github.com/ElectronForConstruct/greenworks-prebuilds/issues/new?assignees=Armaldio&labels=new+release&template=request-a-new-release.md&title=) password as a value
 
