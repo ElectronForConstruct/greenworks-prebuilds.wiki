@@ -25,7 +25,7 @@ Search > Replace... > Find what: "electronforconstruct" > Replace with: #Your Ac
 4. **Generate a new token** on [GitHub](https://github.com/settings/tokens/new) with the **name** `GH_TOKEN`
 5. **Copy** the given **token value**
 6. **Add** new _Environment Variable_ on **Travis CI** with the **name** `GH_TOKEN` and the given **token as the value**
-7. **Add** another _Environment Variable_ with the **name** `ZIP_PASSWORD` and the [requested password](https://github.com/ElectronForConstruct/greenworks-prebuilds/issues/new?assignees=Armaldio&labels=new+release&template=request-a-new-release.md&title=) as a value
+7. **Add** another _Environment Variable_ with the **name** `ZIP_PASSWORD` and the [requested password](https://github.com/ElectronForConstruct/greenworks-prebuilds/issues/new?assignees=Armaldio%2C+TheRealDannyyy&labels=zip&template=sdk-zip-password-request.md&title=) as a value
 
 ## 3. Building With Travis CI
 1. **Go to GitHub desktop** and _commit + push_ the file changes
