@@ -11,9 +11,8 @@
 6. **Open** the _.travis.yml_ file using **Notepad++**
 7. **Edit** _line 63_ and **replace the URL** with your custom **Greenworks Fork** URL <br> (Example: `  - git clone https://github.com/TheRealDannyyy/Steam4C2-Custom-Prebuilds greenworks`)
 8. **Open** the following files in **Notepad++**: 
-- _gh.js_ [greenworks-prebuilds\utils]
-- _Readme.md_ [greenworks-prebuilds]
-- _Package.json_ [greenworks-prebuilds]
+- _Readme.md_ [\greenworks-prebuilds]
+- _Package.json_ [\greenworks-prebuilds]
 9. For each file in **Notepad++**: <br>
 Search > Replace... > Find what: "electronforconstruct" > Replace with: #Your Account Name# (e.g. TheRealDannyyy) > Replace All
 10. **Save changes** for each file (_.travis.yml_; _gh.js_; _Readme.md_; _Package.json_)
