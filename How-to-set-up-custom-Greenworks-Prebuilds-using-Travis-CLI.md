@@ -15,7 +15,7 @@
 - _Package.json_ [\greenworks-prebuilds]
 9. For each file in **Notepad++**: <br>
 Search > Replace... > Find what: "electronforconstruct" > Replace with: #Your Account Name# (e.g. TheRealDannyyy) > Replace All
-10. **Save changes** for each file (_.travis.yml_; _gh.js_; _Readme.md_; _Package.json_)
+10. **Save changes** for each file (_.travis.yml_; _Readme.md_; _Package.json_)
 11. **_OPTIONAL:_** Update Steamworks files inside the SDK.zip, if required by your custom Greenworks Fork
 
 ## 2. Preparing Travis CI
