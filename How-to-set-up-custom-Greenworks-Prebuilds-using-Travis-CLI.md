@@ -1,7 +1,7 @@
 ### Requirements
 * [GitHub Desktop](https://desktop.github.com/) Software
 * [Notepad++](https://notepad-plus-plus.org/downloads/) Software
-* [Travis CLI](https://travis-ci.com/) Account
+* [Travis CI](https://travis-ci.com/) Account
 
 ## 1. Preparing Files
 1. **GitHub Fork** [Prebuilds](https://github.com/ElectronForConstruct/greenworks-prebuilds) (Keep the name!)
@@ -19,18 +19,17 @@ Search > Replace... > Find what: "electronforconstruct" > Replace with: #Your Ac
 10. **Save changes** for each file (_.travis.yml_; _gh.js_; _Readme.md_; _Package.json_)
 11. **_OPTIONAL:_** Update Steamworks files inside the SDK.zip, if required by your custom Greenworks Fork
 
-## 2. Preparing Travis CLI
+## 2. Preparing Travis CI
 1. **Activate GitHub Apps Integration** for [Travis CLI](https://travis-ci.com/account/repositories)
 2. **Select** your GitHub **Greenworks Prebuilds Fork** Repository
 3. **Navigate** to: More Options... > Settings... > Environment Variables
 4. **Generate a new token** on [GitHub](https://github.com/settings/tokens/new) with the **name** `GH_TOKEN`
 5. **Copy** the given **token value**
-6. **Add** new _Environment Variable_ on **Travis CLI** with the **name** `GH_TOKEN` and the given **token as the value**
+6. **Add** new _Environment Variable_ on **Travis CI** with the **name** `GH_TOKEN` and the given **token as the value**
 7. **Add** another _Environment Variable_ with the **name** `ZIP_PASSWORD` and the [requested password](https://github.com/ElectronForConstruct/greenworks-prebuilds/issues/new?assignees=Armaldio&labels=new+release&template=request-a-new-release.md&title=) as a value
 
-## 3. Building With Travis CLI
+## 3. Building With Travis CI
 1. **Go to GitHub desktop** and _commit + push_ the file changes
-2. **Travis CLI** will now **build** your prebuilds
-3. **Cancel build process** by pressing the "X" in the "build history" tab
-4. **Navigate** to: More Options... > Settings... > Cron Jobs
-5. **Select** your _branch_, _interval_ and _always run_ (this will automatically build the prebuild files)
+2. **Travis CI** will now **build** your prebuilds
+3. **Navigate** to: More Options... > Settings... > Cron Jobs
+4. **Select** your _branch_, _interval_ and _always run_ (this will automatically build the prebuild files)
