@@ -28,7 +28,7 @@ Search > Replace... > Find what: "electronforconstruct" > Replace with: #Your Ac
 6. **Add** new _Environment Variable_ on **Travis CLI** with the **name** `GH_TOKEN` and the given **token as the value**
 7. **Add** another _Environment Variable_ with the **name** `ZIP_PASSWORD` and the [requested password](https://github.com/ElectronForConstruct/greenworks-prebuilds/issues/new?assignees=Armaldio&labels=new+release&template=request-a-new-release.md&title=) as a value
 
-## 3. Pushing Travis CLI Builds
+## 3. Building With Travis CLI
 1. **Go to GitHub desktop** and _commit + push_ the file changes
 2. **Travis CLI** will now **build** your prebuilds
 3. **Cancel build process** by pressing the "X" in the "build history" tab
