@@ -1,2 +1,2 @@
 ### Table of contents:
-* How to set up custom Greenworks Prebuilds using Travis CLI
+* How to set up custom Greenworks Prebuilds using Travis CLI ([Open Page](https://github.com/ElectronForConstruct/greenworks-prebuilds/wiki/How-to-set-up-custom-Greenworks-Prebuilds-using-Travis-CLI))
