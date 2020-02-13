@@ -4,8 +4,8 @@
 * [Travis CLI](https://travis-ci.com/) Account
 
 ## 1. Preparing Files
-1. GitHub Fork Prebuilds (keep name): https://github.com/ElectronForConstruct/greenworks-prebuilds
-2. GitHub Fork Greenworks: https://github.com/greenheartgames/greenworks
+1. GitHub Fork [Prebuilds](https://github.com/ElectronForConstruct/greenworks-prebuilds) (keep name):
+2. GitHub Fork [Greenworks](https://github.com/greenheartgames/greenworks)
 3. Clone your Prebuilds Fork locally using GitHub Desktop
 4. Switch to the `master` branch if required
 6. Open the _.travis.yml_ file using Notepad++
